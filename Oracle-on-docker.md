@@ -1,5 +1,7 @@
-oracleinanutshell/oracle-xe-11g - Docker Image | Docker Hub
-Setup Oracle trên docker 
+**oracleinanutshell/oracle-xe-11g - Docker Image | Docker Hub**
+
+**Setup Oracle trên docker **
+
 docker pull oracleinanutshell/oracle-xe-11g
 
 docker run -d -p 49161:1521 -e ORACLE_ALLOW_REMOTE=true oracleinanutshell/oracle-xe-11g
